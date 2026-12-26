@@ -1,6 +1,6 @@
 name: Deploy Browser App
 
-on:
+'on':
 push:
 branches:
 - main
