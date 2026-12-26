@@ -1,0 +1,6 @@
+{
+  "appId": "com.localworld.cdramarecap",
+  "appName": "C Drama Recap Editor",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}

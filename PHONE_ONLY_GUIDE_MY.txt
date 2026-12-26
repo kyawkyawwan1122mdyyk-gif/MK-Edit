@@ -1,0 +1,41 @@
+ဖုန်းတစ်လုံးတည်းဖြင့် C Drama Recap Editor စမ်းသပ်/ထုတ်ဝေရန်
+==========================================================
+
+လိုအပ်မည့်အရာ
+- Android ဖုန်း + Internet
+- GitHub account (Repository ကို Private ထားနိုင်သည်)
+- ZIP ဖိုင်ကို ဖုန်းမှ GitHub repository ထဲ upload လုပ်နိုင်သော Browser
+
+အဆင့် ၁ — GitHub Repository
+1. Chrome မှ https://github.com သို့ဝင်ပါ။
+2. Sign in လုပ်ပြီး New repository ကိုနှိပ်ပါ။
+3. Repository name ကို c-drama-recap-editor ဟုရေးပါ။
+4. Private ရွေးပြီး Create repository နှိပ်ပါ။
+5. ZIP ကို အရင်ဖြည်ပါ။ ဖိုင်အတွင်းရှိ ဖိုင်/ဖိုလ်ဒါများကို repository root သို့ upload လုပ်ပါ။
+   ZIP ဖိုင်ကို ZIP အတိုင်းသာတင်ခြင်း မဟုတ်ပါ။ .github folder ပါအောင်တင်ပါ။
+6. Commit changes နှိပ်ပါ။
+
+အဆင့် ၂ — Browser App
+1. Repository > Settings > Pages ကိုဖွင့်ပါ။
+2. Build and deployment မှ Source ကို GitHub Actions ထားပါ။
+3. Actions tab မှ Deploy Browser App ကိုဖွင့်ပြီး Run workflow နှိပ်ပါ။
+4. အောင်မြင်လျှင် Actions/Deployments ထဲတွင် Website URL ရပါမည်။
+5. Chrome မှ URL ကိုဖွင့်ပြီး Add to Home screen လုပ်နိုင်သည်။
+
+အဆင့် ၃ — Android APK
+1. Repository > Actions ကိုဖွင့်ပါ။
+2. Build Android APK workflow ကိုရွေးပါ။
+3. Run workflow နှိပ်ပါ။
+4. အောင်မြင်ပြီးသော run ကိုဖွင့်ပါ။
+5. Artifacts ထဲမှ C-Drama-Recap-Editor-debug-apk ကို download လုပ်ပါ။
+6. ZIP ကိုဖြည်ပြီး app-debug.apk ကိုရယူပါ။ Android က Install မလုပ်ခွင့်ပြုပါက သတိပေးချက်ကိုဖတ်ပြီး ကိုယ်တိုင်ဆုံးဖြတ်ပါ။ မသိသော APK များကို မတင်ပါနှင့်။
+
+အရေးကြီး — AI အလုပ်လုပ်ရန်
+- လက်ရှိ Frontend သည် UI/Video preview/ရွေးချယ်မှုများအတွက် Starter ဖြစ်သည်။
+- One Click AI Recap နှင့် TTS အတွက် Backend Server တင်ပြီး API URL ချိတ်ရန်လိုသည်။
+- OPENAI_API_KEY ကို Browser, HTML, GitHub repository ထဲ မထည့်ပါနှင့်။ Server ရဲ့ Secret/Environment Variable ထဲတွင်သာ ထားပါ။
+- Backend သည် FFmpeg လိုအပ်သည်။ Free hosting အချို့တွင် video upload size, processing time, storage ကန့်သတ်ချက်ရှိနိုင်သည်။
+- လက်ရှိ Export ခလုတ်သည် အမှန်တကယ် MP4 render မလုပ်သေးပါ။ FFmpeg rendering endpoint ထပ်တည်ဆောက်ရန်လိုသည်။
+- API သုံးစွဲခ ရှိနိုင်သည်။ API key မျှဝေခြင်း၊ မသိသူထံပေးခြင်း မလုပ်ပါနှင့်။
+
+အခက်အခဲဖြစ်ပါက GitHub စာမျက်နှာ Screenshot ပို့ပါ။ တစ်ဆင့်ချင်း လမ်းညွှန်နိုင်သည်။
